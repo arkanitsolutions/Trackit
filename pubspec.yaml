@@ -93,16 +93,28 @@ dev_dependencies:
   mockito: ^5.4.4
   mocktail: ^1.0.1
 
+  # Icon Generation
+  flutter_launcher_icons: ^0.11.0
+
 flutter:
   uses-material-design: true
 
   # Assets
   assets:
     - assets/sample_books/
-  
+    - assets/icon/
+
   # Fonts
   # fonts:
   #   - family: Schyler
   #     fonts:
   #       - asset: fonts/Schyler-Regular.ttf
 
+# App Icon Configuration
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#0A1929"
+  adaptive_icon_foreground: "assets/icon/app_icon.png"
+  remove_alpha_ios: true
